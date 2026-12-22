@@ -1,0 +1,92 @@
+﻿{
+    "mage":  {
+                 "originY":  73,
+                 "originX":  39,
+                 "width":  76,
+                 "height":  76
+             },
+    "trico":  {
+                  "originY":  67,
+                  "originX":  55,
+                  "width":  92,
+                  "height":  71
+              },
+    "asate":  {
+                  "originY":  40,
+                  "originX":  33,
+                  "width":  67,
+                  "height":  44
+              },
+    "grub":  {
+                 "originY":  54,
+                 "originX":  44,
+                 "width":  76,
+                 "height":  59
+             },
+    "jd":  {
+               "originY":  66,
+               "originX":  43,
+               "width":  90,
+               "height":  81
+           },
+    "turtle":  {
+                   "originY":  49,
+                   "originX":  31,
+                   "width":  59,
+                   "height":  55
+               },
+    "bigfoot":  {
+                    "originY":  56,
+                    "originX":  55,
+                    "width":  86,
+                    "height":  65
+                },
+    "aduka":  {
+                  "originY":  54,
+                  "originX":  35,
+                  "width":  73,
+                  "height":  62
+              },
+    "boomer":  {
+                   "originY":  50,
+                   "originX":  55,
+                   "width":  78,
+                   "height":  59
+               },
+    "raon":  {
+                 "originY":  50,
+                 "originX":  42,
+                 "width":  86,
+                 "height":  55
+             },
+    "ice":  {
+                "originY":  67,
+                "originX":  50,
+                "width":  86,
+                "height":  72
+            },
+    "knight":  {
+                   "originY":  65,
+                   "originX":  43,
+                   "width":  81,
+                   "height":  72
+               },
+    "dragon":  {
+                   "originY":  65,
+                   "originX":  41,
+                   "width":  82,
+                   "height":  76
+               },
+    "lightning":  {
+                      "originY":  62,
+                      "originX":  50,
+                      "width":  119,
+                      "height":  77
+                  },
+    "armor":  {
+                  "originY":  68,
+                  "originX":  58,
+                  "width":  116,
+                  "height":  101
+              }
+}
